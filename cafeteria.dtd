@@ -1,0 +1,17 @@
+<!ELEMENT cafeteria (menu, staff)>
+<!ELEMENT menu (category+)>
+
+<!ELEMENT category (product+)>
+<!ATTLIST category name CDATA #REQUIRED>
+
+<!ELEMENT product (name, size, price)>
+<!ATTLIST product id ID #REQUIRED>
+
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT size (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
+
+<!ELEMENT staff (employee+)>
+<!ELEMENT employee (name, position)>
+<!ATTLIST employee id ID #REQUIRED>
+<!ELEMENT position (#PCDATA)>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE cafeteria SYSTEM "cafeteria.dtd">
+<cafeteria>
+    <menu>
+        <category name = "Coffe">
+            <product id="P001">
+                <name>Espresso</name>
+                <size>Small</size>
+                <price>1.50</price>
+            </product>
+            <product id="P002">
+                <name>Latte</name>
+                <size>Medium</size>
+                <price>1.80</price>
+            </product>
+        </category>
+        <category name = "chocolate">
+            <product id="P003">
+                <name>chocolate</name>
+                <size>large</size>
+                <price>1.80</price>
+            </product>
+            <product id="P004">
+                <name>chocolate con churros</name>
+                <size>large</size>
+                <price>3.50</price>
+            </product>   
+        </category>
+    </menu>
